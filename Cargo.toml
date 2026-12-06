@@ -8,7 +8,7 @@ version = "3.0.0"
 edition = "2024"
 rust-version = "1.88"
 license = "GPL-3.0-only"
-repository = "https://github.com/I5UCC/MouseMeeter"
+repository = "https://github.com/unsignedcat/MouseMeeter"
 
 [workspace.dependencies]
 anyhow = "1"

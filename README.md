@@ -1,8 +1,7 @@
 
 # <img src="https://user-images.githubusercontent.com/43730681/171195005-6a738083-34b6-418b-a73e-24d3cc11500c.png" width="32" height="32">  MouseMeeter
-[![Github All Releases](https://img.shields.io/github/downloads/i5ucc/Mousemeeter/total.svg)](https://github.com/I5UCC/Mousemeeter/releases/latest) 
-[![GitHub release (latest by date)](https://img.shields.io/github/downloads/i5ucc/Mousemeeter/latest/total?label=Latest%20version%20downloads)](https://github.com/I5UCC/Mousemeeter/releases/latest)
-<a href='https://ko-fi.com/i5ucc' target='_blank'><img height='35' style='border:0px;height:25px;' src='https://az743702.vo.msecnd.net/cdn/kofi3.png?v=0' border='0' alt='Buy Me a Coffee at ko-fi.com' />
+[![Github All Releases](https://img.shields.io/github/downloads/unsignedcat/Mousemeeter/total.svg)](https://github.com/unsignedcat/Mousemeeter/releases/latest) 
+[![GitHub release (latest by date)](https://img.shields.io/github/downloads/unsignedcat/Mousemeeter/latest/total?label=Latest%20version%20downloads)](https://github.com/unsignedcat/Mousemeeter/releases/latest)
 
 A relatively simple program binding mouse keys to do Voicemeeter Potato commands.
 This program primarily uses the mouse side buttons to control Voicemeeter (And also some other things). 
@@ -38,7 +37,7 @@ Releasing Backward/Forward without triggering any of the above macros will just 
 
 ## Setup
 
-Download `Mousemeeter-windows.zip` from the [latest release](https://github.com/I5UCC/Mousemeeter/releases/latest) and extract it into a folder together with your profile XML files. A default `config.ini` is created there on first start, and `log.txt` is written next to the exe. The log is cleared on each start; once it reaches 2 MB its oldest lines are dropped.
+Download `Mousemeeter-windows.zip` from the [latest release](https://github.com/unsignedcat/Mousemeeter/releases/latest) and extract it into a folder together with your profile XML files. A default `config.ini` is created there on first start, and `log.txt` is written next to the exe. The log is cleared on each start; once it reaches 2 MB its oldest lines are dropped.
 
 ## Configuration
 
